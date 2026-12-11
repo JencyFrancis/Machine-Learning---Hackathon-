@@ -1,4 +1,5 @@
 Machine Learning Hackathon
+
 This project was completed as part of a one day machine learning hackathon. Our group used the SVHN (Street View House Numbers) dataset to develop an image classification model capable of recognising digits from real world images.
 
 We explored transfer learning using pre trained deep learning models and compared the assistance provided by four Generative AI tools: ChatGPT, DeepSeek, Gemini and Microsoft Copilot.
